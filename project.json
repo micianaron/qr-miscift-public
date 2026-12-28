@@ -1,9 +1,13 @@
 {
   "name": "Miscift QR",
-  "status": "released",
+  "status": "live",
   "repository": "https://github.com/micianaron/qr-miscift-public",
   "release": "v1.0.0",
   "benchmarks": "benchmarks/README.md",
   "releases": "https://github.com/micianaron/qr-miscift-public/releases",
-  "version": "1.0.0"
+  "version": "1.0.0",
+  "website": "https://qr.miscift.com/",
+  "tools": 11,
+  "guides": "https://qr.miscift.com/guides",
+  "results": "https://qr.miscift.com/benchmarks"
 }
