@@ -1,0 +1,73 @@
+# Miscift QR
+
+Make static QR codes, read images and print labels without an account.
+
+A printed code can outlive the campaign that created it. QR puts the destination directly in the symbol so that the print does not depend on a redirect account. A librarian can label a shelf with a stable catalogue link or use a plain message for a collection without a web page.
+
+The generator and reader process content on this device. A saved QR image contains the encoded data in a form anyone with a scanner may read.
+
+Built by Mic Ian Aron.
+
+- [Create tools](https://qr.miscift.com/create)
+- [Print & read tools](https://qr.miscift.com/print-read)
+- [Website QR code](https://qr.miscift.com/website-qr-code)
+- [Text QR code](https://qr.miscift.com/text-qr-code)
+- [Contact QR code](https://qr.miscift.com/contact-qr-code)
+- [Wi-Fi QR code](https://qr.miscift.com/wi-fi-qr-code)
+- [Email QR code](https://qr.miscift.com/email-qr-code)
+- [Event QR code](https://qr.miscift.com/event-qr-code)
+- [Phone QR code](https://qr.miscift.com/phone-qr-code)
+- [SMS QR code](https://qr.miscift.com/sms-qr-code)
+- [Location QR code](https://qr.miscift.com/location-qr-code)
+- [Batch QR labels](https://qr.miscift.com/batch-qr-labels)
+- [QR image reader](https://qr.miscift.com/qr-image-reader)
+- [All tools](https://qr.miscift.com/tools)
+- [Todas las herramientas](https://qr.miscift.com/tools-es)
+- [Tous les outils](https://qr.miscift.com/tools-fr)
+- [Todas as ferramentas](https://qr.miscift.com/tools-pt)
+- [Alle Werkzeuge](https://qr.miscift.com/tools-de)
+- [About Miscift QR](https://qr.miscift.com/about)
+- [Miscift QR documentation](https://qr.miscift.com/docs)
+- [Miscift QR guides](https://qr.miscift.com/guides)
+- [Miscift QR knowledge base](https://qr.miscift.com/info)
+- [Privacy policy](https://qr.miscift.com/privacy)
+- [Terms of service](https://qr.miscift.com/terms)
+- [License and attribution](https://qr.miscift.com/license)
+- [Contact Miscift QR](https://qr.miscift.com/contact)
+- [Project status](https://qr.miscift.com/status)
+- [Help and support](https://qr.miscift.com/support)
+- [Security and compliance](https://qr.miscift.com/security-and-compliance)
+- [Legal information](https://qr.miscift.com/legal)
+- [Project principles](https://qr.miscift.com/manifesto)
+- [Review guidelines](https://qr.miscift.com/review-guidelines)
+- [Support Miscift QR](https://qr.miscift.com/donate)
+- [Donation terms](https://qr.miscift.com/donation-terms)
+- [Printed labels and screen codes](https://qr.miscift.com/comparisons)
+- [Miscift QR benchmarks](https://qr.miscift.com/benchmarks)
+- [Countries and languages](https://qr.miscift.com/countries)
+- [Create a printable QR code](https://qr.miscift.com/video-create-a-printable-qr-code)
+- [Miscift QR media library](https://qr.miscift.com/media-library)
+
+## Miscift QR knowledge base
+
+Project and scope A printed code can outlive the campaign that created it. QR puts the destination directly in the symbol so that the print does not depend on a redirect account. A librarian can label a shelf with a stable catalogue link or use a plain message for a collection without a web page. The generator uses qrcode-generator for encoding and jsQR to read image pixels. Papa Parse handles quoted CSV fields and JSZip packages SVG downloads. The local scan check applies to individual codes. Storage and exports The generator and reader process content on this device. A saved QR image contains the encoded data in a form anyone with a scanner may read. Delete exported images, archives and print jobs separately. Treat contact cards, guest network codes and copies in a print queue as readable data. The image reader displays plain text and does not open the destination for you. Website QR code The code stores the address directly. A successful scan confirms the text, not the availability or safety of the destination. Text QR code Long text and some scripts use more bytes. A dense pattern needs more printed space. Anyone who sees the code can read the message. Contact QR code The code carries a vCard. Different contact apps can interpret name order and optional fields differently. Existing prints will keep old details. Wi-Fi QR code A Wi-Fi code contains readable credentials. Use a guest network and treat the print, downloaded image and browser display like a written password. Email QR code The code asks a mail application to prepare a draft. The visitor decides whether to send it. Devices without a mail handler may show the raw text. Event QR code Times are floating local times. For audiences in different time zones consider a web page with explicit offsets instead. Phone QR code The phone handler controls the next step. A scanner may show a prompt or the plain telephone URI. No call is made by this website. SMS QR code The receiving device controls sending. Messaging costs may apply and support for prefilled messages differs between scanners. Location QR code Latitude runs from −90 to 90 and longitude from −180 to 180. Use public meeting points. A map application may contact its own provider. Batch QR labels Up to 100 labels can be printed per run and up to 1,000 codes exported. Batch codes use black on white. Check representative scans before printing. QR image reader Decoding is local. The reader does not follow links. If a scan fails, try a clearer photo taken straight on, without glare or heavy compression. Machine-readable references Use the site index , complete reference or XML sitemap . Countries and languages describes the translation coverage.
+
+## Miscift QR documentation
+
+First steps Enter a complete web address including https:// and check the destination before downloading the image. Open Website QR code Tool reference Website QR code — Enter a complete web address including https:// and check the destination before downloading the image. Text QR code — Type a short message. Choose a dark foreground and a light background and wait for the scan check. Contact QR code — Enter a full name and the details you intend to share. Scan the code and inspect the contact card before saving it. Wi-Fi QR code — Select the security type for a network you administer. Copy its name and password exactly, including spaces. Email QR code — Fill in the recipient and optionally add a subject and a first line. Test the result in a mail app. Event QR code — Set the event title, local start and end times, then include a venue. The end must follow the start. Phone QR code — Enter the intended public number with the country calling code. Inspect the digits after scanning. SMS QR code — Enter the recipient and a short starting message. Download the code after the text has passed the scan check. Location QR code — Enter latitude first and longitude second in decimal degrees. Use a minus sign for south or west. Batch QR labels — Import two columns without a header. Put the caption first and content second. Select paper, copies and margins before building. QR image reader — Choose a JPG, PNG or WebP containing one visible code. The decoded value appears as plain text. Implementation The generator uses qrcode-generator for encoding and jsQR to read image pixels. Papa Parse handles quoted CSV fields and JSZip packages SVG downloads. The local scan check applies to individual codes. Browser requirements Use a recent browser with JavaScript enabled. Local files are loaded only when selected. Clipboard actions may require permission. No account, API key or developer token is required. There is no hosted processing API. Reproduce a known result Generate a short website address using black on white. Save the PNG and run it through the image reader. Compare every character and make sure the blank border remains visible. Then test the final print with a physical camera. If the result differs A logo or pale foreground may hide too much of the pattern. Remove the logo, shorten the text and restore the default colours. With a sheet of labels, keep browser print scaling at actual size and disable headers and footers.
+
+## Countries and languages
+
+Language coverage The directory is available in English, Spanish, French, Portuguese and German. Tool controls, guides, policies and support are written in English. The menu changes the directory language only. Choose a directory English Español Français Português Deutsch Examples by region English can serve readers in Canada, India, Kenya, the United Kingdom and the United States. Spanish is available for readers in Spain, Mexico and Argentina, French for France, Canada and Senegal, Portuguese for Brazil and Portugal, and German for Austria, Germany and Switzerland. These are language examples, not country-specific endorsements or a guarantee of availability. Device differences A static symbol cannot be retargeted after printing. If an address needs to change, use a stable page that you control or print a replacement. This service does not provide scan tracking, analytics or a managed redirect.
+
+## Miscift QR guides
+
+Print a code for a noticeboard Use the shortest stable address you control. A longer address often needs more squares inside the same area. The generator leaves four blank squares around every edge. Keep that border intact when placing the SVG in a poster. Try the printed poster with two different phones from your expected viewing distance. Prepare a set of shelf labels Use one row per shelf. Write “Travel, Europe” inside straight double quotes if the caption itself has a comma, followed by a comma and the catalogue link. Choose three columns on A4 and two copies for each shelf. Print at actual size with browser headers and footers off. Check the first sheet before printing a full set. What does the scan check prove? The browser reads the rendered PNG pixels and compares the result with the requested text. A match catches some colour and logo problems. It cannot anticipate glare, low ink or a phone camera. A centre logo forces level H correction and may increase density. Remove it first if scanning fails. Choose the right data A contact code carries the supplied details directly. A Wi-Fi code exposes the network password to anyone who sees it. Use a guest network and remove old prints after a password change. Events use the time entered without a time zone, so the reader treats it as local time. Always check the imported event before distributing it. Go further Compare methods See the tools Knowledge base
+
+## Privacy policy
+
+Inside the tool The generator and reader process content on this device. A saved QR image contains the encoded data in a form anyone with a scanner may read. The generator uses qrcode-generator for encoding and jsQR to read image pixels. Papa Parse handles quoted CSV fields and JSZip packages SVG downloads. The local scan check applies to individual codes. On this device Delete exported images, archives and print jobs separately. Treat contact cards, guest network codes and copies in a print queue as readable data. The image reader displays plain text and does not open the destination for you. The colour theme is stored locally under miscift.theme. Clear site data in your browser settings to remove this choice. Browser extensions and system clipboard services may have their own access to what you enter. Requests to the website Opening a page requests HTML, scripts, fonts and images from the site host. Ordinary request information can include your IP address, browser, requested path and time. These pages include no advertising scripts or analytics trackers. The tool code does not post your entries to a processing server. When you leave the site Opening GitHub, X, a donation link or your mail application involves a separate service. Its own privacy rules apply. Sending an email shares the address and contents you provide. Use a fictional example for support. Questions For a question about an email or other information you sent directly, write to micianaron@gmail.com . Do not include private documents or passwords.
+
+## License and attribution
+
+Application source The source package for Miscift QR uses the GNU General Public License, version 3. The interface adapts Miscift’s shared navigation, styles, custom icon masks and background texture. Product-specific tools and examples live in this project’s own source tree. See the public repository for version history. GNU GPL version 3 Read the complete license . The bundled text includes the conditions for distributing copies, providing corresponding source and publishing changes. See sections 15 and 16 for the warranty and liability notices. Libraries and typefaces The generator uses qrcode-generator for encoding and jsQR to read image pixels. Papa Parse handles quoted CSV fields and JSZip packages SVG downloads. The local scan check applies to individual codes. Overpass and Lato are distributed with their font licenses. Font Awesome Free icons are used with adjusted sizes and colours. Component credits . Bundled notices GPL-3.0.txt Lato-LICENSE.txt fa-license.txt jsqr-license.txt jszip-license.txt overpass-license.txt papaparse-license.txt qr-license.txt fontawesome-free-LICENSE.txt Brand and user material The code license does not grant an endorsement or the right to present a modified site as the official Miscift service. Review the rights for the project name, illustrations and material you import separately.

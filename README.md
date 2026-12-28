@@ -1,17 +1,20 @@
 # Miscift QR
 
-Create static QR codes and arrange printable labels.
+![Miscift QR](site/assets/banner.jpg)
 
-**Planned.** This is the official public project page. There is no released app or download yet.
+Make static QR codes, read images and print labels without an account.
 
-## Initial scope
+## Run locally
 
-Static QR codes with PNG and SVG downloads.
+Open site/index.html directly or serve the static tree with `python3 -m http.server 8422 --bind 127.0.0.1 --directory site` and visit http://127.0.0.1:8422/. Fonts, scripts, icons, illustrations and screenshots are bundled. No build step, API credentials or accounts are required. The preview and source copy intentionally block search indexing.
 
-## What we plan to test
+## Project structure
 
-Decode generated samples on multiple devices and check printed labels at different sizes. We will publish the test data and limitations alongside results.
+- [Homepage](site/index.html), [searchable tools](site/tools.html) and [guides](site/guides.html).
+- [Tool logic](site/app.js), [route activation](site/activate.js), [navigation](site/navigation.js) and [styles](site/css/).
+- [Storage and privacy](site/privacy.html), [licenses](site/license.html) and [component notices](site/credits.txt).
+- [Verification and limitations](benchmarks/README.md). Run the local server above, install playwright-core 1.66.1 with Node 22 or later and run `node tests/run.mjs` using Chromium at /usr/bin/chromium. Tests use synthetic data.
 
-[Miscift](https://miscift.com/) · [Project releases](https://github.com/micianaron/qr-miscift-public/releases) · [Miscift releases](https://miscift.com/#releases) · [Suggest a use case](https://github.com/micianaron/qr-miscift-public/issues/new)
+## Source
 
-Please use invented examples in public issues. Keep personal information and private files out of reports.
+Application code uses the [GNU GPL version 3](LICENSE). See [notices](NOTICE.md). Font, library and icon terms are included separately. Use made-up examples in public reports. Do not claim that a modified copy is an official Miscift service.

@@ -1,0 +1,49 @@
+# Miscift QR
+
+Make static QR codes, read images and print labels without an account.
+
+A printed code can outlive the campaign that created it. QR puts the destination directly in the symbol so that the print does not depend on a redirect account. A librarian can label a shelf with a stable catalogue link or use a plain message for a collection without a web page.
+
+The generator and reader process content on this device. A saved QR image contains the encoded data in a form anyone with a scanner may read.
+
+Built by Mic Ian Aron.
+
+- [Create tools](https://qr.miscift.com/create)
+- [Print & read tools](https://qr.miscift.com/print-read)
+- [Website QR code](https://qr.miscift.com/website-qr-code)
+- [Text QR code](https://qr.miscift.com/text-qr-code)
+- [Contact QR code](https://qr.miscift.com/contact-qr-code)
+- [Wi-Fi QR code](https://qr.miscift.com/wi-fi-qr-code)
+- [Email QR code](https://qr.miscift.com/email-qr-code)
+- [Event QR code](https://qr.miscift.com/event-qr-code)
+- [Phone QR code](https://qr.miscift.com/phone-qr-code)
+- [SMS QR code](https://qr.miscift.com/sms-qr-code)
+- [Location QR code](https://qr.miscift.com/location-qr-code)
+- [Batch QR labels](https://qr.miscift.com/batch-qr-labels)
+- [QR image reader](https://qr.miscift.com/qr-image-reader)
+- [All tools](https://qr.miscift.com/tools)
+- [Todas las herramientas](https://qr.miscift.com/tools-es)
+- [Tous les outils](https://qr.miscift.com/tools-fr)
+- [Todas as ferramentas](https://qr.miscift.com/tools-pt)
+- [Alle Werkzeuge](https://qr.miscift.com/tools-de)
+- [About Miscift QR](https://qr.miscift.com/about)
+- [Miscift QR documentation](https://qr.miscift.com/docs)
+- [Miscift QR guides](https://qr.miscift.com/guides)
+- [Miscift QR knowledge base](https://qr.miscift.com/info)
+- [Privacy policy](https://qr.miscift.com/privacy)
+- [Terms of service](https://qr.miscift.com/terms)
+- [License and attribution](https://qr.miscift.com/license)
+- [Contact Miscift QR](https://qr.miscift.com/contact)
+- [Project status](https://qr.miscift.com/status)
+- [Help and support](https://qr.miscift.com/support)
+- [Security and compliance](https://qr.miscift.com/security-and-compliance)
+- [Legal information](https://qr.miscift.com/legal)
+- [Project principles](https://qr.miscift.com/manifesto)
+- [Review guidelines](https://qr.miscift.com/review-guidelines)
+- [Support Miscift QR](https://qr.miscift.com/donate)
+- [Donation terms](https://qr.miscift.com/donation-terms)
+- [Printed labels and screen codes](https://qr.miscift.com/comparisons)
+- [Miscift QR benchmarks](https://qr.miscift.com/benchmarks)
+- [Countries and languages](https://qr.miscift.com/countries)
+- [Create a printable QR code](https://qr.miscift.com/video-create-a-printable-qr-code)
+- [Miscift QR media library](https://qr.miscift.com/media-library)
