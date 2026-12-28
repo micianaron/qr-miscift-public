@@ -1,0 +1,46 @@
+{
+  "website-qr-code": [
+    "https://example.org/guide",
+    "https://example.org/guide"
+  ],
+  "text-qr-code": [
+    "caf\u00e9 \u6771\u4eac",
+    "caf\u00e9 \u6771\u4eac"
+  ],
+  "contact-qr-code": [
+    "Alex River",
+    "FN:Alex River"
+  ],
+  "wi-fi-qr-code": [
+    "Guest;Room \u00b7 example-only",
+    "S:Guest\\;Room;"
+  ],
+  "email-qr-code": [
+    "hello@example.org \u00b7 Book club",
+    "subject=Book%20club"
+  ],
+  "event-qr-code": [
+    "Reading circle \u00b7 2027-02-15T16:00 \u00b7 2027-02-15T17:00",
+    "DTEND:20270215T170000"
+  ],
+  "phone-qr-code": [
+    "+12025550103",
+    "tel:+12025550103"
+  ],
+  "sms-qr-code": [
+    "+12025550103 \u00b7 Open today?",
+    "SMSTO:+12025550103:Open today?"
+  ],
+  "location-qr-code": [
+    "51.5 \u00b7 -0.12",
+    "geo:51.5,-0.12"
+  ],
+  "batch-qr-labels": [
+    "Two CSV rows, one quoted comma, three copies",
+    "6"
+  ],
+  "qr-image-reader": [
+    "Read the PNG saved in the website test",
+    "https://example.org/guide"
+  ]
+}
