@@ -3,8 +3,8 @@ const $ = (id) => document.getElementById(id),
   all = (q) => [...document.querySelectorAll(q)],
   val = (id) => $(id).value,
   num = (id) => Number(val(id)),
-  on = (id, f) => $(id).addEventListener("click", f),
-  put = (id, v) => ($(id).textContent = v);
+  on = (id, f) => $(id)?.addEventListener("click", f),
+  put = (id, v) => $(id) && ($(id).textContent = v);
 const clock = (s) =>
   Math.floor(s / 60) + ":" + String(Math.floor(s % 60)).padStart(2, "0");
 function download(name, data, type = "text/plain;charset=utf-8") {
@@ -31,24 +31,8 @@ function notice(s) {
   document.body.append(t);
   setTimeout(() => t.remove(), 3200);
 }
-function tabs(cb = () => {}) {
-  all("[data-tab]").forEach(
-    (b) =>
-      (b.onclick = () => {
-        all("[data-tab]").forEach((x) =>
-          x.setAttribute("aria-pressed", x === b),
-        );
-        all("[data-panel]").forEach(
-          (x) =>
-            (x.hidden = !x.dataset.panel.split(" ").includes(b.dataset.tab)),
-        );
-        cb(b.dataset.tab);
-      }),
-  );
-  all("[data-tab]")[0].click();
-}
 function read(id, fn) {
-  $(id).onchange = async () => {
+  if ($(id)) $(id).onchange = async () => {
     let f = $(id).files[0];
     if (!f) return;
     $(id).value = "";
@@ -61,6 +45,7 @@ function read(id, fn) {
     }
   };
 }
+const [task,variantId] = $("tool").dataset.route.split(":");
 const types = [
   [["Address", "url", "https://miscift.com/"]],
   [["Message", "area"]],
@@ -92,7 +77,7 @@ document.head.append(style);
 function setup() {
   const box = $("inputs");
   box.replaceChildren();
-  for (const [name, t = "text", v = ""] of types[$("kind").selectedIndex]) {
+  for (const [name, t = "text", v = ""] of types[Number(variantId)]) {
     const l = document.createElement("label"),
       f = document.createElement(
         t === "area" ? "textarea" : t.includes("|") ? "select" : "input",
@@ -117,7 +102,7 @@ function payload() {
     enc = encodeURIComponent,
     dt = (s) => s.replace(/[-:]/g, "") + "00";
   if (!a.trim()) throw Error("Fill in the first field to create a code.");
-  switch ($("kind").selectedIndex) {
+  switch (Number(variantId)) {
     case 0:
       if (!/^https?:\/\//i.test(a) || !URL.canParse(a))
         throw Error(
@@ -314,7 +299,7 @@ async function render() {
     );
   }
 }
-$("kind").onchange = setup;
+if(task==="single"){
 let delay;
 document.querySelector(".pad").oninput = (e) => {
   if (["kind", "badge"].includes(e.target.id)) return;
@@ -344,6 +329,8 @@ on("png", () =>
 );
 on("svg", () => download("code.svg", svg, "image/svg+xml"));
 on("print", () => window.print());
+setup();
+}else if(task==="scan"){
 $("photo").onchange = async () => {
   try {
     $("decoded").value =
@@ -354,6 +341,7 @@ $("photo").onchange = async () => {
   }
 };
 on("copy", () => copy(val("decoded")));
+}else{
 let batch = 0;
 function invalidate() {
   batch++;
@@ -440,7 +428,4 @@ on("zip", async () =>
     "application/zip",
   ),
 );
-tabs((t) => {
-  style.disabled = t !== "bulk";
-});
-setup();
+}
