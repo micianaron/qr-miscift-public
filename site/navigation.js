@@ -17,11 +17,12 @@ document.addEventListener('DOMContentLoaded',()=>{const basePath='',localized=n=
     }
     trigger.onclick = () => showSearch(search.hidden);
     field.oninput = () => {
+        const taskLookup={"website-qr-code.html":["make a menu code for a restaurant table","URL QR generator","menu link","link a printed flyer to a website","static QR code","poster design","share an online portfolio in print","website code","portfolio link"],"text-qr-code.html":["encode a short message without a URL","plain text QR","offline message","label a storage bin with text","text code maker","inventory tags"],"contact-qr-code.html":["share a business card by scan","vCard QR","contact sharing","add a contact to a conference badge","contact QR generator","address book","make a scannable contact for a booth","digital business card","trade show badge"],"wi-fi-qr-code.html":["share a guest network at reception","WiFi QR","guest access","print a wireless network sign","Wi-Fi password QR","network setup"],"email-qr-code.html":["prepare a feedback email by scan","mailto QR","email link"],"event-qr-code.html":["add a workshop to a calendar","event QR","calendar invitation","encode a meeting date and time","calendar QR","event schedule"],"phone-qr-code.html":["put a call link on a leaflet","telephone QR","phone number"],"sms-qr-code.html":["prepare a text message for an RSVP","SMS QR","mobile messaging"],"location-qr-code.html":["share coordinates for a meeting point","location QR","map pin"],"batch-qr-labels.html":["print a sheet of library labels","batch QR maker","label printing","create multiple exhibit codes","bulk QR generator","museum signs"],"qr-image-reader.html":["read a QR code from a screenshot","QR image scanner","decode picture","check the link in a saved code","QR decoder","destination check"]};
         const compact = text => text.normalize('NFD').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
-        const query = compact(field.value);
+        const query = compact(field.value.trim().replace(/^(?:how do i|which browser tool can i use to)\s+/i,''));
         matches.replaceChildren();
         if (!query) return;
- const tools=misciftTools.filter(t=>[t.name,localized(t.name)].some(n=>compact(n).includes(query)));
+ const tools=misciftTools.filter(t=>[t.name,localized(t.name),...(taskLookup[t.path]||[])].some(n=>compact(n).includes(query)));
          for (const tool of tools) {
             const link = document.createElement('a');
             link.href = basePath + tool.path;
